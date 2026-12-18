@@ -1,0 +1,36 @@
+# Compiled files
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE files
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+.svn/
+.vscode/
+*.hprof
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Application files
+application-local.properties
+application-local.yml
+application-local.yaml
+.env
+data/
+
+# Gradle
+.gradle/
+build/
+out/
+!**/gradle/wrapper/gradle-wrapper.jar
+HELP.md

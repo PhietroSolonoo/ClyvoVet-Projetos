@@ -1,0 +1,62 @@
+[
+  {
+    "id":"pet-001",
+    "nome":"Rex",
+    "especie":"Cachorro",
+    "raca":"Labrador",
+    "idadeAnos":4,
+    "pesoKg":28,
+    "tutor":"Carlos",
+    "vacinas":[
+      {"nome":"V10","aplicadaEm":"2025-03-10","proximaDoseEm":"2026-03-10"},
+      {"nome":"Antirrábica","aplicadaEm":"2025-07-10","proximaDoseEm":"2026-07-10"}
+    ],
+    "consultas":[
+      {"data":"2025-06-02","motivo":"Check-up de rotina","observacoes":"Peso estável, sem alterações."},
+      {"data":"2025-11-20","motivo":"Coceira excessiva","observacoes":"Suspeita de dermatite alérgica, prescrito Apoquel."}
+    ],
+    "medicamentos":[
+      {"nome":"Apoquel","dose":"16mg","frequencia":"1x ao dia","inicioEm":"2025-11-20","fimEm":"2025-12-05"}
+    ],
+    "comportamento":[
+      {"data":"2025-12-01","observacao":"Coceira reduziu bastante, Rex voltou a brincar normalmente."}
+    ]
+  },
+  {
+    "id":"pet-002",
+    "nome":"Mia",
+    "especie":"Gato",
+    "raca":"SRD",
+    "idadeAnos":2,
+    "pesoKg":3.8,
+    "tutor":"Fernanda",
+    "vacinas":[
+      {"nome":"V4","aplicadaEm":"2026-02-15","proximaDoseEm":"2027-02-15"},
+      {"nome":"Antirrábica","aplicadaEm":"2026-02-15","proximaDoseEm":"2027-02-15"}
+    ],
+    "consultas":[
+      {"data":"2026-02-15","motivo":"Check-up anual","observacoes":"Saudável, peso ideal."}
+    ],
+    "medicamentos":[],
+    "comportamento":[
+      {"data":"2026-09-05","observacao":"Tutora relatou que Mia está apática e comendo menos há 3 dias."}
+    ]
+  },
+  {
+    "id":"pet-003",
+    "nome":"Thor",
+    "especie":"Cachorro",
+    "raca":"Vira-lata",
+    "idadeAnos":0.5,
+    "pesoKg":9,
+    "tutor":"Juliana",
+    "vacinas":[
+      {"nome":"V10 (2ª dose)","aplicadaEm":"2026-08-03","proximaDoseEm":"2026-10-03"}
+    ],
+    "consultas":[
+      {"data":"2026-08-03","motivo":"Protocolo de vacinação filhote","observacoes":"Desenvolvimento normal para a idade."}
+    ],
+    "medicamentos":[],
+    "comportamento":[]
+  }
+]

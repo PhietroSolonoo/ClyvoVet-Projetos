@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ClyvoVet/ClyvoVet.csproj" />
+  <Project Path="../tests/ClyvoVet.UnitTests/ClyvoVet.UnitTests.csproj" />
+  <Project Path="../tests/ClyvoVet.IntegrationTests/ClyvoVet.IntegrationTests.csproj" />
+</Solution>

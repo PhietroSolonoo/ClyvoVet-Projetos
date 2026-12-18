@@ -1,0 +1,14 @@
+# Build output
+bin/
+obj/
+
+# Serilog file sink output
+logs/
+
+# Visual Studio
+.vs/
+*.user
+
+# OS files
+.DS_Store
+Thumbs.db

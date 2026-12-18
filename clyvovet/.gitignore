@@ -1,0 +1,50 @@
+# ---------- Dependências / build ----------
+node_modules/
+bin/
+obj/
+target/
+build/
+dist/
+out/
+.gradle/
+.expo/
+.next/
+
+# ---------- IDEs ----------
+.idea/
+.vs/
+.vscode/
+*.iml
+*.user
+*.suo
+.settings/
+.classpath
+.project
+
+# ---------- Segredos / configuração local ----------
+.env
+.env.*
+!.env.example
+application-local.properties
+appsettings.*.local.json
+*.pem
+*.key
+*.jks
+*.keystore
+
+# ---------- Logs e temporários ----------
+*.log
+logs/
+*.tmp
+*.hprof
+__pycache__/
+*.pyc
+
+# ---------- Sistema operacional ----------
+.DS_Store
+Thumbs.db
+
+# ---------- Artefatos compilados ----------
+*.class
+*.war
+*.ear
